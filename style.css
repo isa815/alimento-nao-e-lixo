@@ -1,0 +1,222 @@
+
+:root {
+    --floresta: #244C38;
+    --salvia: #A8B9A0;
+    --bege: #F1EBDD;
+    --areia: #D8C6A5;
+    --branco: #FAF9F4;
+}
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: var(--bege);
+    color: var(--floresta);
+    font-family: Georgia, serif;
+}
+
+/* CABEÇALHO */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background-color: var(--floresta);
+    color: var(--bege);
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--salvia);
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: var(--bege);
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--salvia);
+}
+
+/* PRIMEIRA SEÇÃO */
+
+.inicio {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 90px 8%;
+}
+
+.texto-inicio {
+    flex: 1;
+}
+
+.etiqueta {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #71866C;
+    font-weight: bold;
+}
+
+.inicio h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    max-width: 580px;
+}
+
+.inicio p:not(.etiqueta) {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 500px;
+}
+
+.imagem-inicio {
+    flex: 1;
+}
+
+.imagem-inicio img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 180px 180px 10px 10px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: var(--floresta);
+    color: var(--bege);
+    padding: 15px 25px;
+    margin-top: 15px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+}
+
+.botao:hover {
+    background-color: #42684E;
+}
+
+/* SEGUNDA SEÇÃO */
+
+.problema {
+    background-color: var(--branco);
+    padding: 85px 8%;
+    text-align: center;
+}
+
+.problema h2,
+.solucoes h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.introducao {
+    max-width: 650px;
+    margin: 0 auto 45px;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.cartoes {
+    display: flex;
+    gap: 22px;
+}
+
+.cartao {
+    flex: 1;
+    background-color: var(--bege);
+    padding: 30px;
+    text-align: left;
+    border-radius: 5px;
+    border-top: 4px solid var(--salvia);
+}
+
+.cartao h3 {
+    font-size: 20px;
+}
+
+.cartao p {
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* TERCEIRA SEÇÃO */
+
+.solucoes {
+    text-align: center;
+    padding: 85px 20%;
+    background-color: var(--salvia);
+}
+
+.solucoes p:not(.etiqueta) {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* RODAPÉ */
+
+footer {
+    background-color: var(--floresta);
+    color: var(--bege);
+    text-align: center;
+    padding: 25px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+/* CELULAR */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .inicio {
+        flex-direction: column;
+        padding: 55px 7%;
+    }
+
+    .inicio h1 {
+        font-size: 36px;
+    }
+
+    .imagem-inicio img {
+        height: 300px;
+    }
+
+    .cartoes {
+        flex-direction: column;
+    }
+
+    .solucoes {
+        padding: 60px 8%;
+    }
+
+}
